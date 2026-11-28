@@ -1,0 +1,228 @@
+---
+import MainLayout from "../../layouts/Layout.astro";
+---
+
+<MainLayout
+  title="Video-Based Human Activity Recognition | Shivan Tillekeratne"
+  description="Research project on video-based human activity recognition using optical flow, segmentation, deep learning, and explainable AI."
+>
+
+  <article class="mx-auto max-w-5xl px-6 py-20">
+
+    <!-- Header -->
+    <header class="max-w-4xl">
+
+      <a
+        href="/projects"
+        class="text-sm font-medium text-gray-600 hover:text-gray-900"
+      >
+        ← Back to Projects
+      </a>
+
+      <p class="mt-10 text-sm font-medium uppercase tracking-wider text-gray-500">
+        Research Project
+      </p>
+
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 md:text-5xl">
+        Hybrid Optical Flow and Segmentation-Guided Spatiotemporal Saliency Refinement for Video-based Human Activity Recognition
+      </h1>
+
+      <p class="mt-6 text-lg leading-8 text-gray-600">
+        A research project focused on improving the spatiotemporal
+        saliency explanation of a pretrained video action recognition
+        model using optical flow, segmentation, and explainability
+        techniques.
+      </p>
+
+    </header>
+
+
+    <!-- Overview -->
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Overview
+      </h2>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        This project explores how motion and object-level information
+        can be incorporated into the explanation of video-based human
+        activity recognition models.
+      </p>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        The approach combines optical flow and segmentation information
+        to generate action-relevant supervision, which is then used to
+        refine the spatiotemporal saliency produced by a pretrained
+        video action recognition model.
+      </p>
+
+    </section>
+
+
+    <!-- Problem -->
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Problem
+      </h2>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        Video action recognition models can identify activities from
+        video sequences, but understanding which spatial and temporal
+        regions contribute to their predictions remains challenging.
+        The project investigates a more action-relevant approach to
+        visual explanation by incorporating motion and segmentation
+        information.
+      </p>
+
+    </section>
+
+
+    <!-- Approach -->
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Approach
+      </h2>
+
+      <div class="mt-8 space-y-8">
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Optical Flow
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            RAFT is used to estimate optical flow and capture motion
+            information across video frames.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Video Segmentation
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            SAM 2 is used to obtain segmentation information that helps
+            identify relevant regions and objects within video frames.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Action Recognition
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            A pretrained Slow R50 video action recognition model is used
+            as the underlying recognition model.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Saliency Refinement
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            Motion and segmentation information are used to generate
+            action-relevant supervision for refining the model's
+            spatiotemporal saliency explanations.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Technologies -->
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Technologies & Techniques
+      </h2>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Python
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          PyTorch
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          PyTorchVideo
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          OpenCV
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          RAFT
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          SAM 2
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Slow R50
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Guided AbsoluteGrad
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- Research -->
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Research Focus
+      </h2>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        The project sits at the intersection of computer vision,
+        video understanding, deep learning, and explainable artificial
+        intelligence, with particular emphasis on producing more
+        meaningful spatiotemporal explanations for video models.
+      </p>
+
+    </section>
+
+
+    <!-- External resources -->
+    <section class="mt-16 border-t border-gray-200 pt-10">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Project Resources
+      </h2>
+
+      <div class="mt-6 flex flex-wrap gap-4">
+
+        <a
+          href="https://drive.google.com/drive/folders/1g9hNIDUIBkuTwdgugu9Wk2tCSn2rnBZJ?usp=drive_link"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md bg-gray-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-gray-700"
+        >
+          Project Resources
+        </a>
+
+      </div>
+
+    </section>
+
+  </article>
+
+</MainLayout>

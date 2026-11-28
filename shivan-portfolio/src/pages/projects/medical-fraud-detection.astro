@@ -1,0 +1,178 @@
+---
+import MainLayout from "../../layouts/Layout.astro";
+---
+
+<MainLayout
+  title="AI-Assisted Medical Fraud Detection | Shivan Tillekeratne"
+  description="Machine learning project for identifying potentially fraudulent medical insurance claims."
+>
+
+  <article class="mx-auto max-w-5xl px-6 py-20">
+
+    <header class="max-w-4xl">
+
+      <a
+        href="/projects"
+        class="text-sm font-medium text-gray-600 hover:text-gray-900"
+      >
+        ← Back to Projects
+      </a>
+
+      <p class="mt-10 text-sm font-medium uppercase tracking-wider text-gray-500">
+        Machine Learning Project
+      </p>
+
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 md:text-5xl">
+        AI-Assisted Medical Fraud Detection
+      </h1>
+
+      <p class="mt-6 text-lg leading-8 text-gray-600">
+        A machine learning system designed to assist in identifying
+        potentially fraudulent medical insurance claims.
+      </p>
+
+    </header>
+
+
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Overview
+      </h2>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        This project combines machine learning with a full-stack web
+        application to support the identification of potentially
+        fraudulent medical insurance claims.
+      </p>
+
+    </section>
+
+
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Technical Approach
+      </h2>
+
+      <div class="mt-8 space-y-8">
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Data Preprocessing
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            Data preprocessing techniques were applied to prepare the
+            insurance claim data for machine learning.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Handling Class Imbalance
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            SMOTE was used to address class imbalance in the dataset
+            and improve the learning process for the minority class.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Classification
+          </h3>
+
+          <p class="mt-2 leading-7 text-gray-600">
+            A Random Forest classification approach was used to
+            distinguish potentially fraudulent claims from other
+            claims.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Application Architecture
+      </h2>
+
+      <p class="mt-4 max-w-4xl leading-8 text-gray-600">
+        The application combines a React frontend with a Django
+        backend, MongoDB for data storage, and a Python-based
+        machine learning workflow.
+      </p>
+
+    </section>
+
+
+    <section class="mt-16">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Technologies
+      </h2>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Python
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          scikit-learn
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          SMOTE
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Random Forest
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          Django
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          React
+        </span>
+
+        <span class="rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-700">
+          MongoDB
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <section class="mt-16 border-t border-gray-200 pt-10">
+
+      <h2 class="text-2xl font-bold text-gray-900">
+        Project Resources
+      </h2>
+
+      <div class="mt-6">
+
+        <a
+          href="https://github.com/ShivanTillekeratne/AI_Assisted_Medical_Fraud_Detection_System"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md bg-gray-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-gray-700"
+        >
+          View on GitHub
+        </a>
+
+      </div>
+
+    </section>
+
+  </article>
+
+</MainLayout>
